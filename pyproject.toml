@@ -1,0 +1,18 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "pixabay-sfx-video-editor"
+version = "0.1.0"
+description = "MCP helper for adding licensed user-selected sound effects to videos"
+requires-python = ">=3.11"
+dependencies = [
+  "mcp>=1.9,<2",
+]
+
+[project.scripts]
+pixabay-sfx-editor = "pixabay_sfx_editor.server:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/pixabay_sfx_editor"]
